@@ -10,12 +10,12 @@ I build front-end apps that hold up against real data: loading and error states 
 
 [Repository](https://github.com/ahme245d/ecommerss)
 
-A storefront built on a REST API. Product listing with pagination, category browsing, cart state in React Context, and a checkout form validated with Formik and Yup. Routing with React Router, data fetching with React Query, styling with Tailwind CSS, deployed to GitHub Pages.
+A storefront built on a REST API. Product listing with pagination, category browsing, cart state in React Context, and a checkout form validated with Formik and Yup. Routing with React Router, data fetching with axios, styling with Tailwind CSS, deployed to GitHub Pages.
 
 ## Tools I use
 
 - **Language:** JavaScript (ES2022), TypeScript, HTML, CSS
-- **Framework:** React 18, React Router, React Query
+- **Framework:** React 18, React Router, Context API
 - **Styling:** Tailwind CSS, CSS Modules
 - **Forms:** Formik, Yup
 - **Build and tooling:** Vite, ESLint, Git, GitHub Pages
